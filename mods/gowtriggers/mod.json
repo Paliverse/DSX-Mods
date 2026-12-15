@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schema/mod.v1.schema.json",
+  "status": "listed",
+  "maintainers": [
+    "SKULLSHOCK3R"
+  ],
+  "name": "GoWTriggers",
+  "author": {
+    "name": "SKULLSHOCK3R",
+    "url": "https://github.com/SKULLSHOCK3R"
+  },
+  "games": [
+    {
+      "name": "God of War",
+      "steam_app_id": 1593500
+    }
+  ],
+  "summary": "Adaptive triggers for God of War: bow tension with the axe, a galloping pulse with the Blades.",
+  "description": "DualSense adaptive triggers for God of War (2018) on PC, driven by what Kratos is doing in game.\n\nWhat you feel:\n- Axe in hand: bow tension on R2 that snaps back\n- Aiming the axe: a strong rolling vibration on R2\n- Blades of Chaos: a galloping pulse on R2 (the chains)\n- Aiming the Blades: a strong rolling vibration on R2 (the spin)\n- Axe thrown: light resistance (empty-handed)\n- L2: light resistance, firmer while aiming\nWhen the game is loading or closed, DSX hands the controller back to your own profile.\n\nHow it works: about 30 times a second it reads a few bytes of the game's memory (read-only; nothing injected, no game file changed) and sends the matching trigger effect to DSX over UDP on 127.0.0.1. It names itself GoWTriggers in DSX's mod feed.\n\nSetup: in DSX turn on incoming UDP and set Controller Emulation to Xbox 360. Unzip to a folder such as C:\\Mods\\GoWTriggers, then set God of War's Steam launch options to:\n\"C:\\Mods\\GoWTriggers\\GoWTriggers.exe\" --with-game %command%\nand press Play. For haptics from the game's sound, turn on audio haptics in a DSX profile for God of War (see README.txt).\n\nTested on Steam build 4757534. Full C# source included (MIT License). Some antivirus programs distrust any program that reads another program's memory; the source is there to check and build yourself.",
+  "note": "Single-player. Needs DSX 3+, incoming UDP on, and Controller Emulation set to Xbox 360.",
+  "links": {
+    "home": "https://www.nexusmods.com/godofwar/mods/414",
+    "source": "https://github.com/SKULLSHOCK3R/ai-workflows/tree/gow-triggers"
+  },
+  "features": [
+    "triggers"
+  ],
+  "transports": [
+    "udp"
+  ],
+  "mod_ids": [
+    "GoWTriggers"
+  ]
+}
