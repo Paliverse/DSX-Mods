@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schema/mod.v1.schema.json",
+  "status": "listed",
+  "maintainers": [
+    "SKULLSHOCK3R"
+  ],
+  "name": "CoDTriggers for Call of Duty: Infinite Warfare",
+  "author": {
+    "name": "SKULLSHOCK3R",
+    "url": "https://github.com/SKULLSHOCK3R"
+  },
+  "games": [
+    {
+      "name": "Call of Duty: Infinite Warfare",
+      "steam_app_id": 292730
+    }
+  ],
+  "summary": "Adaptive triggers for the Infinite Warfare campaign: each weapon class has its own feel.",
+  "description": "DualSense adaptive triggers for the Call of Duty: Infinite Warfare campaign on PC through DSX: every weapon class gets its own R2 feel with matching L2 resistance, and R2 goes slack on an empty magazine; the energy turrets and the Jackal's weapons are covered. Read-only, no code injected, full source included.\n\nWhat you feel: each weapon class has its own R2 feel (rapid buzz for automatics, a slower buzz for bursts, a clean break for semi-automatics and pistols, heavier breaks for shotguns and snipers, heavy resistance for launchers), L2 holds firm and lighter while aiming, and R2 goes slack on an empty magazine. Menus, loading and cutscenes hand the controller back to your own DSX profile.\n\nTested with: Call of Duty: Infinite Warfare on Steam, iw7_ship.exe file version 1.0.0.1 (SHA-256 starts A883EE28EE9F552C), campaign played offline.\nCovers: the campaign only. Infinite Warfare runs every mode from one program, so CoDTriggers first checks the level's loaded zones: the campaign loads common_sp, multiplayer and Zombies do not. If that check fails or cannot be read, CoDTriggers reads nothing else and leaves the triggers on your DSX profile.\nController: the game supports the DualSense through DSX's Xbox 360 emulation; no extra steps.\nFeels in this game: the knife gives R2 a firm, tight feel. The energy turret in the first mission gets the shotgun feel. The pause menu keeps the weapon's feel.\nTested in play: rifles (Volk, KBAR-32), an SMG (Karma-45), shotguns, machine guns, launchers, grenades, aiming, empty magazines, the energy turret in the first mission, Jackal flights, and a game restart.\n\nHow it works: about 30 times a second it reads a few values from the game's memory (read-only; nothing injected, no game file changed) and sends the matching trigger effect to DSX over UDP on 127.0.0.1. It names itself CoDTriggers in DSX's mod feed. Full C# source included (MIT License).",
+  "note": "Campaign only. Close CoDTriggers before playing multiplayer or Zombies (VAC). Needs DSX 3+, incoming UDP on, Xbox 360 emulation.",
+  "links": {
+    "home": "https://www.nexusmods.com/callofdutyinfinitewarfare/mods/21",
+    "source": "https://github.com/SKULLSHOCK3R/ai-workflows/tree/cod-triggers"
+  },
+  "features": [
+    "triggers",
+    "haptics"
+  ],
+  "transports": [
+    "udp"
+  ]
+}
