@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schema/mod.v1.schema.json",
+  "status": "listed",
+  "maintainers": [
+    "SKULLSHOCK3R"
+  ],
+  "name": "CoDTriggers for Call of Duty: Modern Warfare Remastered",
+  "author": {
+    "name": "SKULLSHOCK3R",
+    "url": "https://github.com/SKULLSHOCK3R"
+  },
+  "games": [
+    {
+      "name": "Call of Duty: Modern Warfare Remastered",
+      "steam_app_id": 393080
+    }
+  ],
+  "summary": "Adaptive triggers for the Modern Warfare Remastered campaign: each weapon class has its own feel.",
+  "description": "DualSense adaptive triggers for the Call of Duty: Modern Warfare Remastered campaign on PC through DSX: every weapon class gets its own R2 feel with matching L2 resistance, and R2 goes slack on an empty magazine; the AC-130's 25mm, 40mm and 105mm guns in Death From Above are covered. Read-only, no code injected, full source included.\n\nTested with: Call of Duty: Modern Warfare Remastered on Steam, h1_sp64_ship.exe file version 1.0.0.0 (SHA-256 starts 3D23E86930668244).\nCovers: the campaign. Multiplayer (h1_mp64_ship.exe) is never touched.\nController: turn on the game's own Gamepad option and restart the game. This game reads only the first controller Windows lists: close any game-streaming host (such as Sunshine) or other program that adds a virtual controller before starting it (setup step 3); with an idle virtual controller first, the game ignores the DualSense and the keyboard.\nFeels in this game: in the main and pause menus the triggers go back to your DSX profile. Underbarrel grenade launchers read as grenades and get the grenade feel. Mounted guns are not mapped and leave the triggers on your DSX profile.\nDeath From Above: the AC-130's guns get the launcher feel. The 40mm holds one round at a time, so R2 goes slack for a moment between quick shots.\nTested in play: a rifle (G36C), a pistol (USP .45), aiming, empty magazines, menus, the AC-130, and a game restart.\n\nHow it works: about 30 times a second it reads a few values from the game's memory (read-only; nothing injected, no game file changed) and sends the matching trigger effect to DSX over UDP on 127.0.0.1. It names itself CoDTriggers in DSX's mod feed. Full C# source included (MIT License).",
+  "note": "Single-player only. Needs DSX 3+, incoming UDP on, and Controller Emulation set to Xbox 360.",
+  "links": {
+    "home": "https://www.nexusmods.com/callofdutymodernwarfareremastered/mods/15",
+    "source": "https://github.com/SKULLSHOCK3R/ai-workflows/tree/cod-triggers"
+  },
+  "features": [
+    "triggers",
+    "haptics"
+  ],
+  "transports": [
+    "udp"
+  ],
+  "requires": {
+    "dsx": "3.2"
+  }
+}
