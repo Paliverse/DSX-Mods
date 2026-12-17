@@ -1,19 +1,21 @@
 {
   "$schema": "../../schema/mod.v1.schema.json",
-  "name": "BeamNG_DualSense (NEW)",
+  "name": "BNG_DSX",
   "author": {
-    "name": "Faddix"
+    "name": "Faddix",
+    "url": "https://www.beamng.com/resources/authors/faddix.485314/"
   },
   "games": [
     {
-      "name": "BeamNG.Drive",
+      "name": "BeamNG.drive",
       "steam_app_id": 284160
     }
   ],
-  "summary": "Throttle and brake feedback that simulates traction loss.",
-  "description": "This mod includes:\n\nAdaptive Triggers\n- Throttle Feedback: Simulates traction loss and wheel slip on the right trigger with automatic gun mode\n- Brake Resistance: Variable resistance with ABS feedback on the left trigger, with simulation for power brakes\n- Dynamic Modes: Trigger behavior adapts based on engine state, clutch engagement, and wheel slip\n\nLED Indicators\n- RPM LED Bar: Real-time RPM visualization using HSV color mapping with rev-limiter flash effects\n- Gear Indicator Lights: Player LEDs show current gear with support for reverse and multi-gear configurations\n\n- Note: Only available on DualSense V1 and Edge models due to hardware limitations\n- Engine Temperature Alerts: Microphone LED indicates overheating with pulse and warning modes\n- Engine Status: Visual feedback for stall conditions and check engine warnings with fade effects",
+  "summary": "Adaptive triggers, RPM lights and gear LEDs from your car's telemetry, with in-game settings.",
+  "description": "The mod can be installed from the BeamNG.drive in-game repository (DualSense integration via DSX) or downloaded manually from the github page.\nAlthough BeamNG now supports some DualSense features (for now, only the RPM light), this mods adds support for adaptive triggers, better lightbar support (both change accordingly to car status), and gear indicatiors (on supported hardware, namely V1 controllers and DualSense Edge controllers).",
   "links": {
-    "home": "https://github.com/faddix/BeamNG_DualSense"
+    "home": "https://www.beamng.com/resources/dualsense-integration-via-dsx.36016",
+    "source": "https://github.com/faddix/BeamNG_DualSense"
   },
   "features": [
     "triggers",
@@ -22,5 +24,12 @@
   "transports": [
     "udp"
   ],
-  "status": "listed"
+  "status": "listed",
+  "note": "Needs the DSX UDP Server to be enabled",
+  "maintainers": [
+    "faddix"
+  ],
+  "requires": {
+    "dsx": "3.2"
+  }
 }
