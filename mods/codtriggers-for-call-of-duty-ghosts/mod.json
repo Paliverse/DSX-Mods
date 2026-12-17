@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schema/mod.v1.schema.json",
+  "status": "listed",
+  "maintainers": [
+    "SKULLSHOCK3R"
+  ],
+  "name": "CoDTriggers for Call of Duty: Ghosts",
+  "author": {
+    "name": "SKULLSHOCK3R",
+    "url": "https://github.com/SKULLSHOCK3R"
+  },
+  "games": [
+    {
+      "name": "Call of Duty: Ghosts",
+      "steam_app_id": 209160
+    }
+  ],
+  "summary": "Adaptive triggers for the Ghosts campaign: each weapon class has its own feel.",
+  "description": "DualSense adaptive triggers for the Call of Duty: Ghosts campaign on PC through DSX: every weapon class gets its own R2 feel with matching L2 resistance, and R2 goes slack on an empty magazine; turrets, the A-10 and the remote sniper are covered. Read-only, no code injected, full source included.\n\nWhat you feel: each weapon class has its own R2 feel (rapid buzz for automatics, a slower buzz for bursts, a clean break for semi-automatics and pistols, heavier breaks for shotguns and snipers, heavy resistance for launchers), L2 holds firm and lighter while aiming, and R2 goes slack on an empty magazine. Menus, loading and cutscenes hand the controller back to your own DSX profile.\n\nTested with: Call of Duty: Ghosts on Steam, iw6sp64_ship.exe file version 1.0.0.1 (SHA-256 starts E9F62F2B780D2DCE).\nCovers: the campaign. Multiplayer and Extinction run in iw6mp64_ship.exe, which CoDTriggers never touches.\nController: the game supports the DualSense through DSX's Xbox 360 emulation; no extra steps.\nFeels in this game: grenade launchers held as weapons (the MK32) get the launcher feel; thrown grenades are on the bumpers. Mounted turrets and the A-10 strafe run get the automatic-weapon feel. The pause menu keeps the weapon's feel.\nTested in play: a rifle (Honey Badger), a pistol (M9A1), a sniper (MK14), the MK32, the remote sniper in Struck Down, a mounted turret, the A-10 strafe run, and a game restart.\n\nHow it works: about 30 times a second it reads a few values from the game's memory (read-only; nothing injected, no game file changed) and sends the matching trigger effect to DSX over UDP on 127.0.0.1. It names itself CoDTriggers in DSX's mod feed. Full C# source included (MIT License).",
+  "note": "Single-player only. Needs DSX 3+, incoming UDP on, and Controller Emulation set to Xbox 360.",
+  "links": {
+    "home": "https://www.nexusmods.com/callofdutyghosts/mods/9",
+    "source": "https://github.com/SKULLSHOCK3R/ai-workflows/tree/cod-triggers"
+  },
+  "features": [
+    "triggers",
+    "haptics"
+  ],
+  "transports": [
+    "udp"
+  ],
+  "requires": {
+    "dsx": "3.2"
+  }
+}
