@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schema/mod.v1.schema.json",
+  "status": "listed",
+  "maintainers": [
+    "Haddy18"
+  ],
+  "name": "Watch Dogs: Legion DSX",
+  "author": {
+    "name": "Haddy18",
+    "url": "https://github.com/Haddy18"
+  },
+  "games": [
+    {
+      "name": "Watch Dogs: Legion",
+      "steam_app_id": 2239550
+    }
+  ],
+  "summary": "Adaptive triggers, haptics and the lightbar for Watch Dogs: Legion.",
+  "description": "L2 has a light wall on the whole travel all the time, and a firmer wall while you aim. R2 clicks at 20-60% while you aim. While firing, a pistol has a wall at 30-60% with a clack on every shot, and a rifle or SMG gives a short buzz on every bullet. In a car the brake is a firm wall from 30% and the throttle a soft wall from 50%, always lighter than the brake. Haptics cover shots, aim in and out, weapon switch and the car. The lightbar follows the state: blue idle, white aiming, red firing, orange in a car.\n\nThe effects stop in menus, loading screens, pauses and cinematics, and come back when you play again. They stay on during a phone call while you use the pad. Online play is at your own risk: the mod patches the game in memory.\n\nInstall: copy dinput8.dll, dsxhelper.exe and wdlegion.ini into the game's bin folder. The mod is a dinput8.dll proxy, so remove any other dinput8.dll from that folder first. Settings go in wdlegion.ini: modes and strengths. The log is off by default.",
+  "note": "Needs DSX 3.2 or newer, with Settings > Networking > Mod system on. Patches the game in memory; online modes at your own risk.",
+  "links": {
+    "home": "https://github.com/Haddy18/watchdogs-legion-dsx-mod",
+    "source": "https://github.com/Haddy18/watchdogs-legion-dsx-mod"
+  },
+  "features": [
+    "triggers",
+    "lights",
+    "haptics"
+  ],
+  "transports": [
+    "udp",
+    "pipe"
+  ],
+  "mod_ids": [
+    "wdlegion-dsx"
+  ],
+  "requires": {
+    "dsx": "3.2"
+  }
+}
