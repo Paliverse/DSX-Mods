@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schema/mod.v1.schema.json",
+  "status": "listed",
+  "maintainers": [
+    "SKULLSHOCK3R"
+  ],
+  "name": "CoDTriggers for Call of Duty: World at War",
+  "author": {
+    "name": "SKULLSHOCK3R",
+    "url": "https://github.com/SKULLSHOCK3R"
+  },
+  "games": [
+    {
+      "name": "Call of Duty: World at War",
+      "steam_app_id": 10090
+    }
+  ],
+  "summary": "Adaptive triggers for the World at War campaign: each weapon class has its own feel.",
+  "description": "DualSense adaptive triggers for the Call of Duty: World at War campaign and solo Nazi Zombies on PC through DSX.\n\nTested with: Call of Duty: World at War on Steam, CoDWaW.exe file version 1.7 (SHA-256 starts 732900D158982C33).\nCovers: the campaign and Nazi Zombies, played solo (CoDWaW.exe). That program also runs online co-op, where CoDTriggers is untested: close it before playing online. Multiplayer (CoDWaWmp.exe) is never touched.\nController: the PC game hides its controller support. To turn it on, set the game's Steam launch options (Steam, the game's Properties, Launch Options) to:\n+set monkeytoy 0 +exec default_controller\nThis unlocks the console and loads the game's own controller settings (default_controller.cfg, shipped inside the game). Start the game from Steam after setting it.\nMenus: the game's menus want a mouse, so CoDTriggers includes a small controller bridge for menus only. While a menu is open and the game's window is in front, it uses Windows' SendInput to move the mouse cursor with the right stick, click with R2, and press Enter (Cross), Escape (Circle) and the arrow keys (d-pad). In play it sends nothing. Keep CoDTriggers running for menu control. In menus the triggers go back to your DSX profile.\nKnown quirk: in the very first main menu after starting the game the right stick does not move the cursor; use DSX's touchpad as a mouse there (Cross and Circle work). Once a level has been loaded the cursor works in every menu.\nFeels in this game: mounted machine guns get the automatic-weapon feel; scoped rifles have no class of their own and get the semi-automatic feel (not checked in play).\nTested in play: an SMG (Type 100), a pistol (Nambu, read live), aiming, a mounted machine gun, menus, and a game restart.\n\nHow it works: read-only; it reads a few values from the game's memory and sends trigger effects to DSX over UDP on 127.0.0.1 (ModId CoDTriggers). Full C# source included (MIT License).",
+  "note": "Solo only. Close CoDTriggers before online co-op (untested, ban risk). Needs DSX 3+, UDP on, Home > Virtual device > Xbox 360 emulation.",
+  "links": {
+    "home": "https://www.nexusmods.com/callofdutyworldatwar/mods/141",
+    "source": "https://github.com/SKULLSHOCK3R/ai-workflows/tree/cod-triggers"
+  },
+  "features": [
+    "triggers",
+    "haptics"
+  ],
+  "transports": [
+    "udp"
+  ],
+  "mod_ids": [
+    "CoDTriggers"
+  ],
+  "requires": {
+    "dsx": "3.2"
+  }
+}
