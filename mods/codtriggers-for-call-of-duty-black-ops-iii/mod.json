@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schema/mod.v1.schema.json",
+  "status": "listed",
+  "maintainers": [
+    "SKULLSHOCK3R"
+  ],
+  "name": "CoDTriggers for Call of Duty: Black Ops III",
+  "author": {
+    "name": "SKULLSHOCK3R",
+    "url": "https://github.com/SKULLSHOCK3R"
+  },
+  "games": [
+    {
+      "name": "Call of Duty: Black Ops III",
+      "steam_app_id": 311210
+    }
+  ],
+  "summary": "Adaptive triggers for the Black Ops III campaign: each weapon class has its own feel.",
+  "description": "DualSense adaptive triggers for the Call of Duty: Black Ops III campaign on PC through DSX: every weapon class gets its own R2 feel with matching L2 resistance, and R2 goes slack on an empty magazine; mounted turrets are covered. Read-only, no code injected, full source included.\n\nTested with: Call of Duty: Black Ops III on Steam, BlackOps3.exe (SHA-256 starts 51CA63BBC660E082), campaign played offline.\nCovers: the campaign only. Black Ops III runs every mode (campaign, Zombies, multiplayer) from one program, so CoDTriggers first checks the level's loaded weapons: in the campaign their names end in _cp. If that check fails (Zombies, multiplayer, the main menu) or cannot be read, CoDTriggers reads nothing else and leaves the triggers on your DSX profile. Refusal was seen live in offline Zombies; multiplayer was not tried.\nController: the game supports the DualSense through DSX's Xbox 360 emulation; no extra steps.\nAiming: no aim value was found in this game, so pulling L2 slightly (past about an eighth of its travel) counts as aiming.\nFeels in this game: this profile has no sniper class, so sniper rifles should get the rifle feels (not checked in play); the game's grenade class shares the launcher feel. The pause menu keeps the weapon's feel.\nTested in play: rifles (XR-2 burst, KN-44), a pistol (MR6), empty magazines, the turret at the end of the first mission, and a game restart.\n\nHow it works: about 30 times a second it reads a few values from the game's memory (read-only; nothing injected, no game file changed) and sends the matching trigger effect to DSX over UDP on 127.0.0.1. It names itself CoDTriggers in DSX's mod feed. Full C# source included (MIT License).",
+  "note": "Campaign only. Close CoDTriggers before playing multiplayer or Zombies (VAC). Needs DSX 3+, incoming UDP on, Xbox 360 emulation.",
+  "links": {
+    "home": "https://www.nexusmods.com/callofdutyblackops3/mods/60",
+    "source": "https://github.com/SKULLSHOCK3R/ai-workflows/tree/cod-triggers"
+  },
+  "features": [
+    "triggers",
+    "haptics"
+  ],
+  "transports": [
+    "udp"
+  ]
+}
