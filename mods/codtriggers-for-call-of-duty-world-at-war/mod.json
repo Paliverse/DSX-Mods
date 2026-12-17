@@ -31,5 +31,8 @@
   ],
   "mod_ids": [
     "CoDTriggers"
-  ]
+  ],
+  "requires": {
+    "dsx": "3.2"
+  }
 }
