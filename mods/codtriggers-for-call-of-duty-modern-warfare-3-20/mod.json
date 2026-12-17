@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schema/mod.v1.schema.json",
+  "status": "listed",
+  "maintainers": [
+    "SKULLSHOCK3R"
+  ],
+  "name": "CoDTriggers for Call of Duty: Modern Warfare 3 (2011)",
+  "author": {
+    "name": "SKULLSHOCK3R",
+    "url": "https://github.com/SKULLSHOCK3R"
+  },
+  "games": [
+    {
+      "name": "Call of Duty: Modern Warfare 3 (2011)",
+      "steam_app_id": 42680
+    }
+  ],
+  "summary": "Adaptive triggers for the Modern Warfare 3 (2011) campaign: each weapon class has its own feel.",
+  "description": "DualSense adaptive triggers for the Call of Duty: Modern Warfare 3 (2011) campaign and Special Ops on PC through DSX: every weapon class gets its own R2 feel with matching L2 resistance, and R2 goes slack on an empty magazine; mounted turrets and vehicles are covered; a bridge adds pad support. Read-only, no code injected, full source included.\n\nTested with: Call of Duty: Modern Warfare 3 (2011) on Steam, iw5sp.exe (64-bit, SHA-256 starts A97D2BBC7E495E4C).\nCovers: the campaign and Special Ops (iw5sp.exe). Multiplayer (iw5mp.exe) is never touched.\nController: Modern Warfare 3 on PC has no gamepad support at all, so CoDTriggers includes a controller bridge: while the game's window is in front, it turns the DualSense (as DSX's Xbox 360 controller) into the game's own keys and mouse with Windows' SendInput. It presses keys only for this game, and lets go of everything when the game loses focus, closes, the controller disconnects or CoDTriggers stops.\n\n- Turn Steam Input OFF for Modern Warfare 3 (Steam, the game's Properties, Controller), or every input arrives twice.\n- Keep CoDTriggers running while you play: without it the pad does nothing in this game.\n- The full key list is in README.txt; change the \"controller_bridge\" block in the profile if your bindings differ.\n- In the main and pause menus the bridge switches to menu keys: Cross Enter, Circle and Options Escape, the d-pad the arrow keys, the right stick moves the cursor and R2 clicks.\n\nFeels in this game: mounted turrets get the automatic-weapon feel.\nTested in play: rifles, the XM25 launcher, aiming, empty magazines, menus, a mounted turret, and the chopper gunner at the end of the first mission.\n\nHow it works: about 30 times a second it reads a few values from the game's memory (read-only; nothing injected, no game file changed) and sends the matching trigger effect to DSX over UDP on 127.0.0.1. It names itself CoDTriggers in DSX's mod feed. Full C# source included (MIT License).",
+  "note": "Single-player only. Includes a keyboard and mouse bridge; turn Steam Input off. Needs DSX 3+, incoming UDP on, Xbox 360 emulation.",
+  "links": {
+    "home": "https://www.nexusmods.com/callofdutymodernwarfare3/mods/55",
+    "source": "https://github.com/SKULLSHOCK3R/ai-workflows/tree/cod-triggers"
+  },
+  "features": [
+    "triggers",
+    "haptics"
+  ],
+  "transports": [
+    "udp"
+  ]
+}
