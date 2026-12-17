@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schema/mod.v1.schema.json",
+  "status": "listed",
+  "maintainers": [
+    "SKULLSHOCK3R"
+  ],
+  "name": "CoDTriggers for Call of Duty: Black Ops II",
+  "author": {
+    "name": "SKULLSHOCK3R",
+    "url": "https://github.com/SKULLSHOCK3R"
+  },
+  "games": [
+    {
+      "name": "Call of Duty: Black Ops II",
+      "steam_app_id": 202970
+    }
+  ],
+  "summary": "Adaptive triggers for the Black Ops II campaign: each weapon class has its own feel.",
+  "description": "DualSense adaptive triggers for the Call of Duty: Black Ops II campaign on PC through DSX: every weapon class gets its own R2 feel with matching L2 resistance, and R2 goes slack on an empty magazine; mounted guns, turrets, vehicles and the F-38 jet are covered. Read-only, no code injected, full source included.\n\nWhat you feel: each weapon class has its own R2 feel (rapid buzz for automatics, a slower buzz for bursts, a clean break for semi-automatics and pistols, heavier breaks for shotguns and snipers, heavy resistance for launchers), L2 holds firm and lighter while aiming, and R2 goes slack on an empty magazine. Menus, loading and cutscenes hand the controller back to your own DSX profile.\n\nTested with: Call of Duty: Black Ops II on Steam, t6sp.exe (SHA-256 starts 493296691AD5E9E5).\nCovers: the campaign (t6sp.exe). Multiplayer (t6mp.exe) and Zombies (t6zm.exe) are never touched.\nController: the game supports the DualSense through DSX's Xbox 360 emulation; no extra steps.\nFeels in this game: this profile has no sniper class, so sniper rifles should get the rifle feels (not checked in play); the game's grenade class shares the launcher feel. The pause menu keeps the weapon's feel.\nExtra feels: mounted guns and turrets get the automatic-weapon feel. Cars and the F-38 jet in Cordis Die get the driving feel: R2 a throttle with resistance building through the pull, L2 a firm brake. Horse riding is steered with the stick and keeps the weapon's feel.\nTested in play: rifles (M27, Type 25), the Metalstorm, the Executioner (shotgun feel), pistols, aiming, an empty magazine (after picking up weapons in a different order), turrets, the car and the jet in Cordis Die, and a game restart.\n\nHow it works: about 30 times a second it reads a few values from the game's memory (read-only; nothing injected, no game file changed) and sends the matching trigger effect to DSX over UDP on 127.0.0.1. It names itself CoDTriggers in DSX's mod feed. Full C# source included (MIT License).",
+  "note": "Single-player only. Needs DSX 3+, incoming UDP on, and Controller Emulation set to Xbox 360.",
+  "links": {
+    "home": "https://www.nexusmods.com/callofdutyblackops2/mods/75",
+    "source": "https://github.com/SKULLSHOCK3R/ai-workflows/tree/cod-triggers"
+  },
+  "features": [
+    "triggers",
+    "haptics"
+  ],
+  "transports": [
+    "udp"
+  ]
+}
