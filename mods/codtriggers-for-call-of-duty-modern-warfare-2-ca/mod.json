@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schema/mod.v1.schema.json",
+  "status": "listed",
+  "maintainers": [
+    "SKULLSHOCK3R"
+  ],
+  "name": "CoDTriggers for Call of Duty: Modern Warfare 2 Campaign Remastered",
+  "author": {
+    "name": "SKULLSHOCK3R",
+    "url": "https://github.com/SKULLSHOCK3R"
+  },
+  "games": [
+    {
+      "name": "Call of Duty: Modern Warfare 2 Campaign Remastered"
+    }
+  ],
+  "summary": "Adaptive triggers for the campaign: each weapon class has its own R2 and L2 feel.",
+  "description": "DualSense adaptive triggers for the Call of Duty: Modern Warfare 2 Campaign Remastered campaign on PC through DSX: every weapon class gets its own R2 feel with matching L2 resistance, and R2 goes slack on an empty magazine; mounted guns and turrets are covered. Read-only, no code injected, full source included.\n\nWhat you feel: each weapon class has its own R2 feel (rapid buzz for automatics, a slower buzz for bursts, a clean break for semi-automatics and pistols, heavier breaks for shotguns and snipers, heavy resistance for launchers), L2 holds firm and lighter while aiming, and R2 goes slack on an empty magazine. Menus, loading and cutscenes hand the controller back to your own DSX profile.\n\nTested with: Call of Duty: Modern Warfare 2 Campaign Remastered on Battle.net, MW2CR.exe file version 1.0.0.0 (SHA-256 starts 9D554376FBE78248).\nCovers: the campaign (the game has no multiplayer).\nController: turn on the game's own Gamepad option. This game reads only the first controller Windows lists: close any game-streaming host (such as Sunshine) or other program that adds a virtual controller before starting it (setup step 3), or the game ignores your DualSense.\nFeels in this game: mounted guns and turrets get the automatic-weapon feel (their magazine is ignored). Underbarrel grenade launchers read as grenades and get the grenade feel. The pause menu keeps the weapon's feel.\nTested in play: a rifle (M4A1), a pistol (Desert Eagle), aiming, turrets, and a game restart.\n\nHow it works: about 30 times a second it reads a few values from the game's memory (read-only; nothing injected, no game file changed) and sends the matching trigger effect to DSX over UDP on 127.0.0.1. It names itself CoDTriggers in DSX's mod feed. Full C# source included (MIT License).",
+  "note": "Single-player only. Needs DSX 3+, incoming UDP on, and Controller Emulation set to Xbox 360.",
+  "links": {
+    "home": "https://www.nexusmods.com/codmw2campaignremastered/mods/22",
+    "source": "https://github.com/SKULLSHOCK3R/ai-workflows/tree/cod-triggers"
+  },
+  "features": [
+    "triggers"
+  ],
+  "transports": [
+    "udp"
+  ]
+}
