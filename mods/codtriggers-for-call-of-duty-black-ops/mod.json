@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schema/mod.v1.schema.json",
+  "status": "listed",
+  "maintainers": [
+    "SKULLSHOCK3R"
+  ],
+  "name": "CoDTriggers for Call of Duty: Black Ops",
+  "author": {
+    "name": "SKULLSHOCK3R",
+    "url": "https://github.com/SKULLSHOCK3R"
+  },
+  "games": [
+    {
+      "name": "Call of Duty: Black Ops",
+      "steam_app_id": 42700
+    }
+  ],
+  "summary": "Adaptive triggers for the Black Ops campaign: each weapon class has its own feel.",
+  "description": "DualSense adaptive triggers for the Call of Duty: Black Ops campaign and solo Zombies on PC through DSX: every weapon class gets its own R2 feel with matching L2 resistance, and R2 goes slack on an empty magazine; vehicles get a throttle and brake; miniguns, the AA gun and turrets are covered. Read-only, no code injected, full source included.\n\nTested with: Call of Duty: Black Ops on Steam, BlackOps.exe (SHA-256 starts 909DD358FA8A44E3).\nCovers: the campaign and solo Zombies (both run in BlackOps.exe). Multiplayer uses BlackOpsMP.exe, which CoDTriggers never touches. Online Zombies is untested.\nController: turn on the game's own Gamepad option (Options, Controls) and restart the game.\nFeels in this game: this profile has no sniper class, so sniper rifles should get the rifle feels (not checked in play); the game's grenade class shares the launcher feel (so hand grenades and the underbarrel grenade launcher both feel heavy). The pause menu keeps the weapon's feel.\nExtra feel: at the wheel of a vehicle (for example the car escape in Cuba) R2 becomes a throttle with resistance building through the pull, and L2 a firm brake.\nTested in play: rifles (M16, AK-47), pistols (ASP, Makarov), the underbarrel grenade launcher, empty magazines, the car escape in Cuba, a bike ride, a carried and a mounted minigun, the anti-aircraft gun and the turret at the end of the Bay of Pigs mission (proper gun feels), solo Zombies on Kino der Toten, and a game restart.\n\nHow it works: about 30 times a second it reads a few values from the game's memory (read-only; nothing injected, no game file changed) and sends the matching trigger effect to DSX over UDP on 127.0.0.1. It names itself CoDTriggers in DSX's mod feed. Full C# source included (MIT License).",
+  "note": "Solo only. Close CoDTriggers before any online play, Zombies included (untested, VAC ban risk). Needs DSX 3+, incoming UDP on, Xbox 360 emulation.",
+  "links": {
+    "home": "https://www.nexusmods.com/callofdutyblackops/mods/29",
+    "source": "https://github.com/SKULLSHOCK3R/ai-workflows/tree/cod-triggers"
+  },
+  "features": [
+    "triggers",
+    "haptics"
+  ],
+  "transports": [
+    "udp"
+  ]
+}
