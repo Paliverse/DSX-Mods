@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schema/mod.v1.schema.json",
+  "status": "listed",
+  "maintainers": [
+    "SKULLSHOCK3R"
+  ],
+  "name": "CoDTriggers for Call of Duty: Advanced Warfare",
+  "author": {
+    "name": "SKULLSHOCK3R",
+    "url": "https://github.com/SKULLSHOCK3R"
+  },
+  "games": [
+    {
+      "name": "Call of Duty: Advanced Warfare",
+      "steam_app_id": 209650
+    }
+  ],
+  "summary": "Adaptive triggers for the Advanced Warfare campaign: each weapon class has its own feel.",
+  "description": "DualSense adaptive triggers for the Call of Duty: Advanced Warfare campaign on PC through DSX: every weapon class gets its own R2 feel with matching L2 resistance, and R2 goes slack on an empty magazine; the remote sniper is covered. Read-only, no code injected, full source included.\n\nWhat you feel: each weapon class has its own R2 feel (rapid buzz for automatics, a slower buzz for bursts, a clean break for semi-automatics and pistols, heavier breaks for shotguns and snipers, heavy resistance for launchers), L2 holds firm and lighter while aiming, and R2 goes slack on an empty magazine. Menus, loading and cutscenes hand the controller back to your own DSX profile.\n\nTested with: Call of Duty: Advanced Warfare on Steam, s1_sp64_ship.exe file version 2.0.0.1 (SHA-256 starts A30A1100F040FF2A).\nCovers: the campaign. Exo Zombies and multiplayer run in s1_mp64_ship.exe, which CoDTriggers never touches.\nController: the game supports the DualSense through DSX's Xbox 360 emulation; no extra steps.\nFeels in this game: burst-fire weapons such as the IMR get the semi-automatic feel (the game does not mark burst fire). The exo shield and the EM1 are not mapped and leave the triggers on your DSX profile. The pause menu keeps the weapon's feel; loading screens and cutscenes go back to your DSX profile.\nTested in play: rifles (the IMR), a pistol (the Atlas 45), aiming, a game restart, and the WASP drone (its gun gets the automatic feel).\n\nHow it works: about 30 times a second it reads a few values from the game's memory (read-only; nothing injected, no game file changed) and sends the matching trigger effect to DSX over UDP on 127.0.0.1. It names itself CoDTriggers in DSX's mod feed. Full C# source included (MIT License).",
+  "note": "Single-player only. Needs DSX 3+, incoming UDP on, and Controller Emulation set to Xbox 360.",
+  "links": {
+    "home": "https://www.nexusmods.com/callofdutyadvancedwarfare/mods/15",
+    "source": "https://github.com/SKULLSHOCK3R/ai-workflows/tree/cod-triggers"
+  },
+  "features": [
+    "triggers",
+    "haptics"
+  ],
+  "transports": [
+    "udp"
+  ]
+}
