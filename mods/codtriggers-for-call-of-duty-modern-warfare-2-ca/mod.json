@@ -26,5 +26,8 @@
   ],
   "transports": [
     "udp"
-  ]
+  ],
+  "requires": {
+    "dsx": "3.2"
+  }
 }
